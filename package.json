@@ -3,6 +3,7 @@
   "private": true,
   "description": "Sitio informativo de Little Beauty, maquillaje infantil.",
   "scripts": {
+    "build": "node scripts/build-worker.mjs",
     "dev": "wrangler dev",
     "deploy": "wrangler deploy"
   },
