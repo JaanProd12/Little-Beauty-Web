@@ -1,0 +1,12 @@
+{
+  "name": "little-beauty-web",
+  "private": true,
+  "description": "Sitio informativo de Little Beauty, maquillaje infantil.",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}
