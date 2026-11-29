@@ -13,7 +13,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Shrikhand&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=3">
 </head>
 <body>
   <!-- Fondo decorativo animado -->
@@ -30,8 +30,6 @@
 
   <svg width="0" height="0" style="position:absolute" aria-hidden="true">
     <symbol id="star" viewBox="0 0 24 24"><path d="M12 1.5l2.9 7.1 7.6.6-5.8 5 1.8 7.4L12 17.6l-6.5 4 1.8-7.4-5.8-5 7.6-.6z" fill="currentColor"/></symbol>
-    <symbol id="ic-facebook" viewBox="0 0 24 24"><path d="M13.5 21.5v-8h2.7l.4-3.2h-3.1V8.3c0-.9.3-1.5 1.6-1.5h1.7V4c-.3 0-1.3-.1-2.5-.1-2.4 0-4.1 1.5-4.1 4.2v2.3H7.5v3.2h2.7v8h3.3z" fill="currentColor"/></symbol>
-    <symbol id="ic-instagram" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5.5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.4" cy="6.6" r="1.3" fill="currentColor"/></symbol>
   </svg>
 
   <header class="top">
@@ -64,8 +62,8 @@
         <div class="social rv">
           <p class="social-label">Síguenos</p>
           <ul class="social-list">
-            <li><a class="social-btn fb" href="https://www.facebook.com/share/18RCs9mYju/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" aria-label="Little Beauty en Facebook (se abre en otra pestaña)"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ic-facebook"/></svg>Facebook</a></li>
-            <li><a class="social-btn ig" href="https://www.instagram.com/littlebeauty_makeup" target="_blank" rel="noopener noreferrer" aria-label="Little Beauty en Instagram (se abre en otra pestaña)"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ic-instagram"/></svg>Instagram</a></li>
+            <li><a class="social-btn fb" href="https://www.facebook.com/share/18RCs9mYju/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" aria-label="Little Beauty en Facebook (se abre en otra pestaña)"><svg class="social-ic" width="32" height="32" viewBox="0 0 24 24" aria-hidden="true"><defs><clipPath id="fb-clip"><circle cx="12" cy="12" r="12"/></clipPath></defs><circle cx="12" cy="12" r="12" fill="#1877F2"/><path clip-path="url(#fb-clip)" fill="#fff" d="M13.6 24v-9.3h3.1l.5-3.6h-3.6V8.8c0-1 .3-1.8 1.8-1.8h1.9V3.8c-.3 0-1.5-.1-2.8-.1-2.8 0-4.7 1.7-4.7 4.8v2.6H6.7v3.6h3.1V24z"/></svg>Facebook</a></li>
+            <li><a class="social-btn ig" href="https://www.instagram.com/littlebeauty_makeup" target="_blank" rel="noopener noreferrer" aria-label="Little Beauty en Instagram (se abre en otra pestaña)"><svg class="social-ic" width="32" height="32" viewBox="0 0 24 24" aria-hidden="true"><defs><radialGradient id="ig-grad" cx="0.3" cy="1.07" r="1.3"><stop offset="0" stop-color="#fdf497"/><stop offset=".05" stop-color="#fdf497"/><stop offset=".45" stop-color="#fd5949"/><stop offset=".6" stop-color="#d6249f"/><stop offset=".9" stop-color="#285aeb"/></radialGradient></defs><rect width="24" height="24" rx="6.5" fill="url(#ig-grad)"/><rect x="5" y="5" width="14" height="14" rx="4.2" fill="none" stroke="#fff" stroke-width="1.8"/><circle cx="12" cy="12" r="3.4" fill="none" stroke="#fff" stroke-width="1.8"/><circle cx="16.3" cy="7.7" r="1.05" fill="#fff"/></svg>Instagram</a></li>
           </ul>
         </div>
       </div>
@@ -197,6 +195,6 @@
     <p class="pf-reports"></p>
   </dialog>
 
-  <script src="app.js" defer></script>
+  <script src="app.js?v=3" defer></script>
 </body>
 </html>

@@ -193,19 +193,14 @@ mark { background: linear-gradient(transparent 55%, var(--pink-soft) 55%); color
 .social-list { list-style: none; margin: 0; padding: 0; display: flex; gap: 12px; flex-wrap: wrap; justify-content: center; }
 .social-btn {
   display: inline-flex; align-items: center; gap: 8px;
-  padding: 9px 18px 9px 10px; border-radius: 999px;
+  padding: 8px 18px 8px 8px; border-radius: 999px;
   background: var(--white); border: 2px dashed var(--pink);
   font-weight: 600; font-size: 15px; text-decoration: none; color: var(--ink);
   transition: transform .4s var(--ease-spring), border-color .3s, background-color .3s;
 }
-.social-btn svg {
-  width: 30px; height: 30px; padding: 5px; border-radius: 50%;
-  color: #fff; background: #1877f2;
-  transition: transform .5s var(--ease-spring);
-}
-.social-btn.ig svg { background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fd5949 45%, #d6249f 60%, #285aeb 90%); }
+.social-btn .social-ic { width: 32px; height: 32px; flex: none; transition: transform .5s var(--ease-spring); }
 .social-btn:hover { transform: translateY(-3px) scale(1.05); border-style: solid; background: #fff; }
-.social-btn:hover svg { transform: rotate(-12deg) scale(1.1); }
+.social-btn:hover .social-ic { transform: rotate(-12deg) scale(1.1); }
 .social-btn:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
 @keyframes spin { to { transform: rotate(360deg); } }
 

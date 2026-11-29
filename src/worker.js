@@ -23,7 +23,9 @@ export default {
     const file = SITE[path];
     const headers = {
       "Content-Type": file.type,
-      "Cache-Control": path.endsWith(".html") ? "no-cache" : "public, max-age=86400",
+      // HTML, CSS y JS se revalidan siempre para que los cambios se vean al instante;
+      // las imágenes se guardan un día.
+      "Cache-Control": file.type.startsWith("image/") ? "public, max-age=86400" : "no-cache",
       "X-Content-Type-Options": "nosniff",
       "Referrer-Policy": "strict-origin-when-cross-origin",
     };
